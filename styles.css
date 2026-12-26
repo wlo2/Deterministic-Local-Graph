@@ -1,0 +1,69 @@
+.deterministic-local-graph.view-content {
+	position: relative;
+	padding: 0;
+	overflow: hidden;
+}
+
+.dlg-svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+	font-family: var(--font-interface);
+	user-select: none;
+}
+
+.deterministic-local-graph.is-empty .dlg-svg,
+.deterministic-local-graph:not(.is-empty) .dlg-empty {
+	display: none;
+}
+
+.dlg-empty {
+	padding: var(--size-4-4);
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	text-align: center;
+}
+
+/* Colours come from the core graph's `.graph-view.color-*` rules, which set `color` on these elements. */
+.dlg-edge {
+	fill: none;
+	stroke: currentColor;
+}
+
+.dlg-node circle {
+	fill: currentColor;
+}
+
+.dlg-node {
+	cursor: var(--cursor);
+	outline: none;
+}
+
+.dlg-node:focus-visible circle {
+	stroke: var(--interactive-accent);
+	stroke-width: 2px;
+}
+
+.dlg-label,
+.dlg-more {
+	fill: currentColor;
+	/* A halo in the pane's background keeps labels readable over edges. */
+	stroke: var(--background-secondary);
+	stroke-width: 0.3em;
+	stroke-linejoin: round;
+	paint-order: stroke;
+}
+
+.mod-root .dlg-label,
+.mod-root .dlg-more {
+	stroke: var(--background-primary);
+}
+
+.dlg-more {
+	color: var(--text-faint);
+}
+
+.dlg-svg.is-hovering .dlg-node:not(.is-related),
+.dlg-svg.is-hovering .dlg-edge:not(.is-related) {
+	opacity: 0.2;
+}

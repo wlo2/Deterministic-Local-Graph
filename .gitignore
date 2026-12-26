@@ -1,0 +1,12 @@
+# npm
+node_modules
+
+# Built plugin: attach to GitHub releases instead.
+main.js
+*.map
+
+# Obsidian plugin data
+data.json
+
+.DS_Store
+contact-sheet.html

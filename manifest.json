@@ -1,0 +1,9 @@
+{
+	"id": "deterministic-local-graph",
+	"name": "Deterministic Local Graph",
+	"version": "0.1.0",
+	"minAppVersion": "1.13.1",
+	"description": "Show the active note and its links as a sidebar graph that looks the same every time and always fits the pane.",
+	"author": "wlo2",
+	"isDesktopOnly": false
+}

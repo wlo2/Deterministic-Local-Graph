@@ -1,0 +1,20 @@
+{
+	"name": "deterministic-local-graph",
+	"version": "0.1.0",
+	"description": "Show the active note and its links as a sidebar graph that looks the same every time and always fits the pane.",
+	"main": "main.js",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"test": "node --test \"tests/**/*.test.ts\"",
+		"contact-sheet": "node scripts/contact-sheet.mjs"
+	},
+	"license": "GPL-3.0-only",
+	"devDependencies": {
+		"esbuild": "0.25.5",
+		"obsidian": "1.14.4",
+		"typescript": "^5.8.3"
+	}
+}
